@@ -22,6 +22,11 @@ This app submits RSVP entries to Google Sheets via a Google Apps Script Web App.
 Open your Google Sheet, then go to **Extensions -> Apps Script** and paste this into `Code.gs`:
 
 ```js
+function doGet(e) {
+  return ContentService.createTextOutput("RSVP Endpoint is active.")
+    .setMimeType(ContentService.MimeType.TEXT);
+}
+
 function doPost(e) {
 	try {
 		// Prefer FormData field `payload` (works without CORS), else use raw JSON body.
@@ -32,7 +37,7 @@ function doPost(e) {
 		if (!payloadText) throw new Error('No payload received');
 		var data = JSON.parse(payloadText);
 
-		var ss = SpreadsheetApp.openById('1Xcq898xdwwCalto6bwH-wVj2Yw4QmzGmjGUKaoLqV6Y');
+		var ss = SpreadsheetApp.openById('1X8F47py4O69C6S8iyDviKksAjk3c0D6RxCv-TG0h4Oo');
 		var sheet = ss.getSheetByName('RSVP') || ss.getSheets()[0];
 
 		// Header (only if empty)

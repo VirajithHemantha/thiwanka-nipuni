@@ -201,7 +201,7 @@ function RealisticPetal({ size = 20, className = "" }: { size?: number; classNam
 }
 
 function Countdown() {
-  const targetDate = new Date("2026-06-18T18:00:00").getTime();
+  const targetDate = new Date("2026-05-28T09:00:00").getTime();
   const [timeLeft, setTimeLeft] = useState({
     days: 0,
     hours: 0,
@@ -276,7 +276,7 @@ type GuestEntry = {
 };
 
 function RSVPForm() {
-  const endpoint = "https://script.google.com/macros/s/AKfycbzNTEBAHz6dwBesgZN1ZMzbbtyo2pefiZEkj1BM770pUwUWlFxAPnusvRxzQB0z2J5xMQ/exec";
+  const endpoint = "https://script.google.com/macros/s/AKfycbylEgRhhn0nVROPY-3P-HPUKLiDrG267Dq5vUn-97B1N7VIxrG0rIAlF9lJIU_S9WHV9g/exec";
 
   const [attendance, setAttendance] = useState<Attendance>("yes");
   const [partyType, setPartyType] = useState<PartyType>("individual");
@@ -381,7 +381,7 @@ function RSVPForm() {
       <p className="text-[12px] md:text-sm text-umber/80 font-bold uppercase tracking-widest mb-4 md:mb-6 text-center leading-relaxed">
         Please let us know by
         <br />
-        04.06.2026
+        14.05.2026
       </p>
 
       <form onSubmit={submit} className="space-y-4 md:space-y-4 px-1 md:px-2">
@@ -603,10 +603,10 @@ export default function App() {
               className="absolute top-12 md:top-24 left-0 right-0 text-center z-10 pointer-events-none"
             >
               <h1 className="serif text-4xl md:text-6xl text-umber font-bold md:font-light tracking-[0.2em] drop-shadow-md">
-                Mahela & Himesha
+                Thiwanka & Nipuni
               </h1>
               <p className="mt-3 text-xs md:text-sm uppercase tracking-[0.6em] text-umber/80 font-bold drop-shadow-sm">
-                18 June 2026
+                28 May 2026
               </p>
             </motion.div>
 
@@ -888,7 +888,7 @@ export default function App() {
             <div className="absolute inset-x-0 top-1/2 -translate-y-1/2 h-32 bg-umber/5 blur-3xl rounded-full" />
 
             <motion.h2 whileHover={{ scale: 1.05 }} className="script text-[13vw] sm:text-6xl md:text-9xl text-umber font-bold drop-shadow-lg relative z-10 leading-none">
-              Mahela
+              Thiwanka
             </motion.h2>
 
             <div className="relative flex items-center justify-center shrink-0">
@@ -905,7 +905,7 @@ export default function App() {
             </div>
 
             <motion.h2 whileHover={{ scale: 1.05 }} className="script text-[13vw] sm:text-6xl md:text-9xl text-umber font-bold drop-shadow-lg relative z-10 leading-none">
-              Himesha
+              Nipuni
             </motion.h2>
           </div>
 
@@ -1084,37 +1084,51 @@ export default function App() {
 
 
 
-                    {/* hosting families */}
+                    {/* Sri Subha Mangalam Greeting */}
                     <div className="space-y-0.5">
-                      <p className="text-[9px] sm:text-[10px] md:text-[11px] uppercase tracking-[0.25em] text-taupe font-medium">
-                        Loving Son of
+                      <p className="serif text-[11px] sm:text-xs tracking-[0.2em] uppercase text-sage font-bold">
+                        Sri Subha Mangalam
                       </p>
-                      <p className="serif text-[10px] sm:text-[11px] md:text-[13px] uppercase tracking-[0.3em] text-umber font-bold md:font-normal leading-relaxed">
-                        MR. A.C.K.P. KULARATNE & MRS. J.A.C.P. JAYAKODY
-                      </p>
-                      <p className="text-[9px] sm:text-[10px] md:text-[11px] uppercase tracking-[0.25em] text-taupe font-medium">
-                        &
-                      </p>
-                      <p className="text-[9px] sm:text-[10px] md:text-[11px] uppercase tracking-[0.25em] text-taupe font-medium">
-                        Loving Daughter of
-                      </p>
-                      <p className="serif text-[10px] sm:text-[11px] md:text-[13px] uppercase tracking-[0.3em] text-umber font-bold md:font-normal leading-relaxed">
-                        MR. M. WEERASINGHE & LATE MRS. T.M.M. THENNAKOON
+                      <p className="serif italic text-[9px] sm:text-[10px] text-taupe/80">
+                        Auspicious Greetings &amp; Prosperous Wedding
                       </p>
                     </div>
 
-                    <p className="serif mb-2.5 sm:mb-0 text-[11px] sm:text-[12px] md:text-[14px] uppercase tracking-[0.2em] text-taupe/80 font-bold md:font-normal leading-relaxed max-w-[220px] md:max-w-xs">
-                      REQUEST THE PLEASURE OF YOUR COMPANY TO CELEBRATE THE MARRIAGE OF THEIR CHILDREN
+                    {/* hosting families */}
+                    <div className="space-y-1">
+                      <div className="space-y-0.5">
+                        <p className="text-[9px] sm:text-[10px] md:text-[11px] uppercase tracking-[0.25em] text-taupe font-medium">
+                          Mr. Nimal Premachandra &amp; His Lady's Loving Son
+                        </p>
+                        <p className="serif text-[11px] sm:text-[12px] md:text-[14px] uppercase tracking-[0.25em] text-umber font-bold leading-relaxed">
+                          Thiwanka Madhushani
+                        </p>
+                      </div>
+                      <p className="text-[9px] sm:text-[10px] md:text-[11px] uppercase tracking-[0.25em] text-taupe font-medium">
+                        &amp;
+                      </p>
+                      <div className="space-y-0.5">
+                        <p className="text-[9px] sm:text-[10px] md:text-[11px] uppercase tracking-[0.25em] text-taupe font-medium">
+                          Mr. Sunil Wickramasinghe &amp; His Lady's Loving Daughter
+                        </p>
+                        <p className="serif text-[11px] sm:text-[12px] md:text-[14px] uppercase tracking-[0.25em] text-umber font-bold leading-relaxed">
+                          Nipuni Koshala
+                        </p>
+                      </div>
+                    </div>
+
+                    <p className="serif mb-2.5 sm:mb-0 text-[10px] sm:text-[11px] md:text-[12px] uppercase tracking-[0.15em] text-taupe/80 font-bold md:font-normal leading-relaxed max-w-[280px] md:max-w-md">
+                      On the joyful occasion of them joining hands, this is a cordial invitation extended to you / both of you / all of you.
                     </p>
 
                     {/* couple names */}
                     <div className="flex flex-col md:flex-row items-center justify-center gap-1 md:gap-4 max-w-full px-2">
                       <span className="script text-[32px] sm:text-[38px] md:text-[48px] font-bold md:font-normal text-sage drop-shadow-sm leading-[1.1]">
-                        Mahela
+                        Thiwanka
                       </span>
                       <span className="text-taupe/50 text-sm md:text-xl font-serif">&amp;</span>
                       <span className="script text-[32px] sm:text-[38px] md:text-[48px] font-bold md:font-normal text-sage drop-shadow-sm leading-[1.1]">
-                        Himesha
+                        Nipuni
                       </span>
                     </div>
 
@@ -1123,16 +1137,19 @@ export default function App() {
                       <div className="h-px flex-1 bg-sand/45" />
                       <div className="flex flex-col items-center gap-0.5">
                         <span className="serif text-[28px] sm:text-[32px] md:text-4xl text-umber font-bold md:font-medium leading-none">
-                          18
+                          28
                         </span>
                         <span className="text-[9px] sm:text-[10px] md:text-[11px] uppercase tracking-[0.3em] text-taupe font-bold">
-                          JUNE · THURSDAY
+                          MAY · THURSDAY
                         </span>
                         <span className="text-[9px] sm:text-[10px] md:text-[11px] uppercase tracking-[0.25em] text-taupe font-bold">
-                          6:00 PM · 2026
+                          9:00 AM - 4:00 PM · 2026
+                        </span>
+                        <span className="text-[9px] sm:text-[10px] md:text-[11px] uppercase tracking-[0.25em] text-taupe font-bold">
+                          PORUWA CEREMONY · 10:08 AM
                         </span>
                         <span className="serif mt-1 block max-w-[220px] px-2 text-[11px] sm:text-[12px] md:text-[13px] uppercase tracking-[0.12em] text-umber/75 text-center leading-snug break-words font-bold md:font-medium">
-                          PABAVEE REGENCY HOTEL, GAMPAHA
+                          ATULA FESTIVAL HALL
                         </span>
                       </div>
                       <div className="h-px flex-1 bg-sand/45" />
@@ -1216,7 +1233,7 @@ export default function App() {
                   <div className="flex flex-col items-center">
                     <p className="text-[11px] md:text-sm uppercase tracking-[0.4em] text-umber/80 font-black mb-1 md:mb-2">Thursday</p>
                     <div className="relative inline-block px-6 md:px-8 py-1 md:py-2 border-y border-umber/30">
-                      <p className="serif text-6xl md:text-9xl font-bold text-umber leading-none">18</p>
+                      <p className="serif text-6xl md:text-9xl font-bold text-umber leading-none">28</p>
                       <motion.div
                         animate={{ opacity: [0.4, 1, 0.4] }}
                         transition={{ repeat: Infinity, duration: 2 }}
@@ -1225,7 +1242,7 @@ export default function App() {
                         <Sparkles size={12} className="md:w-4 md:h-4" />
                       </motion.div>
                     </div>
-                    <p className="serif text-lg md:text-3xl font-bold tracking-[0.2em] mt-2 md:mt-3 text-umber">JUNE</p>
+                    <p className="serif text-lg md:text-3xl font-bold tracking-[0.2em] mt-2 md:mt-3 text-umber">MAY</p>
                   </div>
 
                   <div className="pt-1">
@@ -1261,7 +1278,7 @@ export default function App() {
                       <h3 className="serif text-4xl md:text-5xl tracking-[0.3em] font-bold text-umber">RSVP</h3>
                     </div>
 
-                    <p className="text-[12px] md:text-sm uppercase tracking-[0.4em] text-umber/80 font-bold mt-1">by 04.06.2026</p>
+                    <p className="text-[12px] md:text-sm uppercase tracking-[0.4em] text-umber/80 font-bold mt-1">by 14.05.2026</p>
                   </div>
                 </div>
               }
@@ -1283,55 +1300,44 @@ export default function App() {
             <FlipCard
               containerClassName="w-full h-[300px] md:h-[350px] lg:h-[350px]"
               front={
-                <div className="w-full h-full relative group">
-                  <img
-                    src="https://www.watersedge.lk/wp-content/uploads/2026/01/004A2024-1024x1536.jpg"
-                    alt="Waters Edge Grand Ballroom"
-                    className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105"
-                    referrerPolicy="no-referrer"
-                  />
-                  <div className="absolute inset-0 bg-black/20 group-hover:bg-black/10 transition-colors duration-500" />
-                  <div className="absolute top-6 right-6 md:top-10 md:right-10 bg-white/60 backdrop-blur-md p-4 md:p-8 border border-white/60 rounded-2xl group-hover:bg-white/80 transition-all duration-700 shadow-xl">
-                    <p className="serif text-[8px] md:text-xs uppercase tracking-[0.4em] text-sage/80 mb-2 flex items-center gap-2">
-                      <span className="w-4 h-px bg-sage/30" />
-                      The Location
-                    </p>
-                    <h3 className="serif text-2xl md:text-5xl text-sage leading-tight drop-shadow-sm font-medium">
-                      Pabavee Regency
-                      <br />
-                      Hotel, Gampaha
-                    </h3>
+                <div className="w-full h-full bg-white p-6 flex flex-col justify-center items-center text-center relative group overflow-hidden">
+                  <div className="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/paper-fibers.png')] opacity-10 pointer-events-none" />
+                  <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-48 h-48 bg-sage/5 rounded-full blur-3xl pointer-events-none" />
+                  <div className="absolute -bottom-6 -left-6 text-sage/10">
+                    <MapPin size={120} />
+                  </div>
+                  <div className="relative z-10 space-y-3 md:space-y-6">
+                    <div className="flex flex-col items-center gap-2">
+                      <MapPin className="text-sage w-10 h-10 md:w-12 md:h-12 animate-bounce" />
+                      <p className="serif italic text-[18px] md:text-2xl text-umber font-bold group-hover:scale-110 transition-transform">The Location</p>
+                      <h3 className="serif text-3xl md:text-4xl tracking-[0.2em] font-bold text-umber">Atula Festival Hall</h3>
+                    </div>
 
                     <motion.button
                       data-no-flip
                       whileHover={{ scale: 1.05 }}
                       whileTap={{ scale: 0.95 }}
-                      onClick={() => window.open("https://maps.app.goo.gl/Bb5k8Gs9iEVmN8126", "_blank")}
+                      onClick={() => window.open("https://maps.app.goo.gl/CcvGRD1YqbQ1kg5H6", "_blank")}
                       className="mt-3 md:mt-5 px-5 py-2 md:px-7 md:py-3 bg-sage text-white rounded-full text-[9px] md:text-xs font-bold uppercase tracking-widest hover:bg-zinc-800 transition-colors"
                     >
                       View Map
                     </motion.button>
-                  </div>
-
-                  <div className="absolute bottom-6 left-6 md:bottom-10 md:left-10 text-sage flex items-center gap-3 bg-white/60 backdrop-blur-md px-4 py-2 rounded-full border border-white/60 shadow-lg">
-                    <MapPin className="text-sage animate-bounce" size={16} />
-                    <p className="serif text-[10px] md:text-sm tracking-[0.2em] font-bold uppercase">Pabavee Regency Hotel</p>
                   </div>
                 </div>
               }
               back={
                 <>
                   <MapPin size={24} className="text-sage mb-4 md:mb-6 opacity-70 md:w-9 md:h-9" />
-                  <h4 className="serif text-2xl md:text-4xl text-sage mb-2 md:mb-4">Pabavee Regency Hotel</h4>
+                  <h4 className="serif text-2xl md:text-4xl text-sage mb-2 md:mb-4">Atula Festival Hall</h4>
                   <p className="text-[10px] md:text-sm text-zinc-500 uppercase tracking-widest leading-loose mb-4 md:mb-6">
-                    No. 150, Mudungoda,
+                    Atula Festival Hall,
                     <br />
-                    Gampaha
+                    Sri Lanka
                   </p>
                   <motion.button
                     whileHover={{ scale: 1.05 }}
                     whileTap={{ scale: 0.95 }}
-                    onClick={() => window.open("https://maps.app.goo.gl/Bb5k8Gs9iEVmN8126", "_blank")}
+                    onClick={() => window.open("https://maps.app.goo.gl/CcvGRD1YqbQ1kg5H6", "_blank")}
                     className="px-6 py-2 md:px-8 md:py-3 bg-sage text-white rounded-full text-[10px] md:text-xs font-bold uppercase tracking-widest hover:bg-zinc-800 transition-colors"
                   >
                     View Map
@@ -1353,7 +1359,7 @@ export default function App() {
               front={
                 <div className="w-full h-full relative group overflow-hidden">
                   <img
-                    src="/images/3.jpeg"
+                    src="/time.png"
                     alt="Timeline"
                     className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110"
                     referrerPolicy="no-referrer"
@@ -1385,13 +1391,35 @@ export default function App() {
 
                   <div className="w-full max-w-sm space-y-4 md:space-y-6 text-left">
                     <div className="flex items-start gap-2 md:gap-4">
-                      <span className="serif text-sage font-bold text-[10px] md:text-base w-12 md:w-20 text-right shrink-0 pt-1">6:00 PM</span>
+                      <span className="serif text-sage font-bold text-[10px] md:text-base w-12 md:w-20 text-right shrink-0 pt-1">9:00 AM</span>
+                      <div className="w-px h-full bg-sage/30 relative mt-2 -ml-[1px] md:-ml-2 shrink-0">
+                        <div className="absolute top-0 -left-[3px] w-2 h-2 rounded-full bg-sage" />
+                      </div>
+                      <div>
+                        <p className="text-[10px] md:text-xs font-bold uppercase tracking-wider">Event Commences</p>
+                        <p className="serif text-[10px] md:text-xs italic text-zinc-500">Welcome of the Guests</p>
+                      </div>
+                    </div>
+
+                    <div className="flex items-start gap-2 md:gap-4">
+                      <span className="serif text-sage font-bold text-[10px] md:text-base w-12 md:w-20 text-right shrink-0 pt-1">10:08 AM</span>
                       <div className="w-px h-full bg-sage/30 relative mt-2 -ml-[1px] md:-ml-2 shrink-0">
                         <div className="absolute top-0 -left-[3px] w-2 h-2 rounded-full bg-sage" />
                       </div>
                       <div>
                         <p className="text-[10px] md:text-xs font-bold uppercase tracking-wider">Poruwa Ceremony</p>
-                        <p className="serif text-[10px] md:text-xs italic text-zinc-500">Followed by Reception</p>
+                        <p className="serif text-[10px] md:text-xs italic text-zinc-500">Traditional Custom Commencing</p>
+                      </div>
+                    </div>
+
+                    <div className="flex items-start gap-2 md:gap-4">
+                      <span className="serif text-sage font-bold text-[10px] md:text-base w-12 md:w-20 text-right shrink-0 pt-1">4:00 PM</span>
+                      <div className="w-px h-full bg-sage/30 relative mt-2 -ml-[1px] md:-ml-2 shrink-0">
+                        <div className="absolute top-0 -left-[3px] w-2 h-2 rounded-full bg-sage" />
+                      </div>
+                      <div>
+                        <p className="text-[10px] md:text-xs font-bold uppercase tracking-wider">Farewell</p>
+                        <p className="serif text-[10px] md:text-xs italic text-zinc-500">End of Celebrations</p>
                       </div>
                     </div>
                   </div>
@@ -1409,35 +1437,7 @@ export default function App() {
           <Countdown />
         </div>
 
-        {/* Premium Moments Gallery */}
-        <div className="w-full max-w-5xl mx-auto px-4 mt-16 md:mt-24 mb-4 md:mb-12">
-          <div className="text-center mb-8 md:mb-16">
-            <p className="text-[12px] md:text-sm uppercase tracking-[0.6em] text-umber/80 font-bold mb-2">Moments</p>
-            <div className="h-px w-12 bg-umber/20 mx-auto" />
-          </div>
 
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6 px-2 md:px-0">
-            {[1, 2, 4, 5].map((num, idx) => (
-              <motion.div
-                key={num}
-                initial={{ opacity: 0, y: 40 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.8, delay: idx * 0.15, ease: [0.22, 1, 0.36, 1] }}
-                className={`relative group overflow-hidden rounded-[1.5rem] md:rounded-[2rem] shadow-xl border-[3px] border-white/80 aspect-[3/4] md:aspect-[4/5] ${idx % 2 === 1 ? "mt-8 md:mt-12" : "mb-8 md:mb-12"
-                  }`}
-              >
-                <img
-                  src={`/images/${num}.jpeg`}
-                  alt={`Moment ${num}`}
-                  className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110"
-                  loading="lazy"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-umber/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
-              </motion.div>
-            ))}
-          </div>
-        </div>
 
         <motion.footer
           initial={{ opacity: 0 }}
