@@ -1101,7 +1101,7 @@ export default function App() {
                           Mr. Nimal Premachandra &amp; His Lady's Loving Son
                         </p>
                         <p className="serif text-[11px] sm:text-[12px] md:text-[14px] uppercase tracking-[0.25em] text-umber font-bold leading-relaxed">
-                          Thiwanka Madhushani
+                          Thiwanka Madhushan
                         </p>
                       </div>
                       <p className="text-[9px] sm:text-[10px] md:text-[11px] uppercase tracking-[0.25em] text-taupe font-medium">
@@ -1112,7 +1112,7 @@ export default function App() {
                           Mr. Sunil Wickramasinghe &amp; His Lady's Loving Daughter
                         </p>
                         <p className="serif text-[11px] sm:text-[12px] md:text-[14px] uppercase tracking-[0.25em] text-umber font-bold leading-relaxed">
-                          Nipuni Koshala
+                          Nipuni Kaushalya
                         </p>
                       </div>
                     </div>
